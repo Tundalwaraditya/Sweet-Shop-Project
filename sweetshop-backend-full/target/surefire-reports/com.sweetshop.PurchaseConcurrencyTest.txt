@@ -1,0 +1,11 @@
+-------------------------------------------------------------------------------
+Test set: com.sweetshop.PurchaseConcurrencyTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.454 s <<< FAILURE! - in com.sweetshop.PurchaseConcurrencyTest
+testPurchaseReducesQuantity  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: java.lang.IllegalStateException: Error processing condition on org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration.propertySourcesPlaceholderConfigurer
+Caused by: java.lang.IllegalStateException: Failed to introspect Class [com.sweetshop.security.SecurityConfig] from ClassLoader [jdk.internal.loader.ClassLoaders$AppClassLoader@105be200]
+Caused by: java.lang.NoClassDefFoundError: jakarta/servlet/Filter
+Caused by: java.lang.ClassNotFoundException: jakarta.servlet.Filter
+
